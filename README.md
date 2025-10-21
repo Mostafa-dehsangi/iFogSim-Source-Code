@@ -30,3 +30,9 @@ git pull origin master
 
 2. Redowan Mahmud and Rajkumar Buyya, <A href="http://www.buyya.com/papers/iFogSim-Tut.pdf">Modelling and Simulation of Fog and Edge Computing Environments using iFogSim Toolkit</A>, Fog and Edge Computing: Principles and Paradigms, Wiley Press, New York, USA, 2018 (in press).
 
+if you need server you can use following website.
+https://clouddigit.org/vps/iran/
+https://clouddigit.org/vps/europe/
+https://clouddigit.org/dedicated-server/iran/
+https://clouddigit.org/dedicated-server/virtual-dedicated-server-iran/
+https://clouddigit.org/dedicated-server/leasetoown/
